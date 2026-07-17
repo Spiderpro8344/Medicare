@@ -1,0 +1,6 @@
+{
+  "name": "Elderly Medication Reminder SMS Bot",
+  "description": "An SMS and WhatsApp bot simulator designed for elderly and rural patients to manage medications, query dosages, log adherence, and automatically alert family members when 3 consecutive doses are missed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
